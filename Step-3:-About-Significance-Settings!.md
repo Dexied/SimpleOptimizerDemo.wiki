@@ -10,4 +10,5 @@ These settings are responsible for framerate when the Actor/Character/Pawn is ou
 ![image](https://github.com/user-attachments/assets/ae7352da-6f14-457b-8698-6a1ef2ae144f)
 
 * **MaxSignificanceOutsideScreen** - is the maximum TickRate you can have when your Actor/Character/Pawn is off screen. This value can be from 0 to 1!
+
 * **DisableSignificanceOutsideScreenCheckNearlyDistanceSq** - This is an area where angle based Significance will not work! This is needed for example when you want SkeletalMesh animations to work smoothly when the AI is close to the player! **The distance is squared! For example, if I want to make the distance this 500 units, it should be 500 * 500 = 250 000**! The picture shows 1,000,000, which is 1,000 * 1,000!
